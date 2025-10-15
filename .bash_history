@@ -21,3 +21,8 @@ ssh -i "Ubuntu_key_pair.pem" ubuntu@ec2-43-205-140-146.ap-south-1.compute.amazon
 exit
 ssh -i "karabasayya_key_pair.pem" ubuntu@ec2-13-126-79-18.ap-south-1.compute.amazonaws.com
 exit
+git init cartoons
+git clone https://github.com/karabasayya123/cartoons.git
+git log --online
+echo "m1" >> sam.txt
+ls
